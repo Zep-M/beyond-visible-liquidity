@@ -1,0 +1,3 @@
+# AI-assisted research & development
+
+This independent project used extensive assistance from ChatGPT and Claude. ChatGPT proposed research designs, drafted most of the code, helped debug and interpret experiments, and assisted with packaging. Claude reviewed methodology and numerical interpretations and revised the manuscript. Zep Marinc directed the research objectives and budget, coordinated the tools, ran the experiments locally and selected which recommendations to adopt. The author is responsible for the final publication. No claim is made that the code was independently written by the author. Cross-model critique is not independent empirical replication; neither AI system is an academic author.

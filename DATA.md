@@ -1,0 +1,3 @@
+# Data availability
+
+The historical research uses Databento GLBX.MDP3, NQ.v.0, October 12–16 and November 2–6 and 9–13, 2026, 09:30–16:00 New York time. No raw or processed market data, order IDs, row-level predictions, donor-bearing fitted models or acquisition credentials are distributed. Synthetic examples are artificial. The empirical tables and figures contain aggregate research results, not reconstructable order records. Applicable Databento and CME terms remain in force; no separate written permission is asserted. See https://databento.com/legal/user-agreement and https://databento.com/datasets/GLBX.MDP3. Public code alone does not reproduce the empirical model fitting or execution simulation.
