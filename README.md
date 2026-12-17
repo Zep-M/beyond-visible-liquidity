@@ -2,6 +2,7 @@
 [![Research tests](https://github.com/Zep-M/beyond-visible-liquidity/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Zep-M/beyond-visible-liquidity/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%20%7C%203.12-blue)
 ![Research](https://img.shields.io/badge/Research-Market%20Microstructure-334155)
+
 **Predicting Order Book Dynamics Using Market-by-Order Data**  
 *The Limits of Order-Level Predictability Under Aggregation and Execution Latency*
 
