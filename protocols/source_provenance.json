@@ -1,0 +1,94 @@
+{
+  "blv/book.py": {
+    "origin": "orderbook.py",
+    "symbols": [
+      "OrderBook"
+    ],
+    "source_sha256": "0225583366b8569bdee6770226c0ed36c0b00a45f532772a10bb86b27da76226"
+  },
+  "blv/priority.py": {
+    "origin": "queue_position_research.py",
+    "symbols": [
+      "QueueBook",
+      "test_queue"
+    ],
+    "source_sha256": "b5b182584c06d04c03317bc88efe6e7079b9d1bbe1be29ab521cc9c3ac8637b5"
+  },
+  "blv/refresh.py": {
+    "origin": "queue_refresh_v3.py",
+    "symbols": [
+      "RefreshQueueBook",
+      "test_refresh",
+      "allocation",
+      "event_context"
+    ],
+    "source_sha256": "6d69eb95ab2d4f3036147523f6314e1ccd8fc25e8a18af9bb64d471fd1d1d69a"
+  },
+  "blv/audit_core.py": {
+    "origin": "queue_batch_research.py",
+    "symbols": [
+      "audit_event"
+    ],
+    "source_sha256": "8243a40d85426434a342587b4a5457c920305af7e8e11f2cd38ce736bb9d2e21"
+  },
+  "blv/audit.py": {
+    "origin": "queue_batch_v3.py",
+    "symbols": [
+      "audited_class"
+    ],
+    "source_sha256": "37313923bf26748a4900439fb168ed3908f0ec47fd011fa20b5ed2534621ca62"
+  },
+  "blv/contact.py": {
+    "origin": "event_wall_labels.py",
+    "symbols": [
+      "make_state",
+      "set_first",
+      "set_reaction",
+      "update_state",
+      "censor",
+      "finalize",
+      "test_labels",
+      "get_depth",
+      "trade_evidence",
+      "episode_done"
+    ],
+    "source_sha256": "3536ffd057020b0d6e39ed66876b6ef52c77ea35ff56eef35a497bc3310a2155"
+  },
+  "blv/sampled_labels.py": {
+    "origin": "deep_wall_research.py",
+    "symbols": [
+      "first_true",
+      "step_ms",
+      "time_ms",
+      "to_ticks",
+      "level_depth",
+      "first_outcome",
+      "reaction_outcome",
+      "test_labels"
+    ],
+    "source_sha256": "fbd28913243cffc37d40a302c6f3db50cdc2867ecaab290dee5db20ad60ce6c1"
+  },
+  "blv/scoring.py": {
+    "origin": "future_depth_prediction.py",
+    "symbols": [
+      "crps_empirical",
+      "test_scoring"
+    ],
+    "source_sha256": "82602b35c9c4415f26c965db2eddeb133298e0dc0dfeb8010fa087e42224195d"
+  },
+  "blv/decomposition.py": {
+    "origin": "liquidity_decomposition.py",
+    "symbols": [
+      "prepare"
+    ],
+    "source_sha256": "41478e7cf1f9e4903fec5d99e9471cfb9ff87ca95d3c8c97c7c78f9ba077af70"
+  },
+  "blv/diagnostics.py": {
+    "origin": "age_placebo_analysis.py",
+    "symbols": [
+      "make_permutation",
+      "test_permutation"
+    ],
+    "source_sha256": "e27da329398bd417b4e274c63792ec24bf708f214b3d6f16b828d5e266dc88dc"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "order_observations": 1885544,
+  "november_records": 402355774,
+  "original_fifo_agreement_pct": 97.4271211614667,
+  "conditional_fifo_agreement_pct": 99.99802358721415,
+  "conditional_coverage_pct": 96.7488419427742,
+  "original_pass_days": 0,
+  "conditional_pass_days": 15,
+  "wall_fill_gain_pct": 5.435220064932169,
+  "wall_fill_signflip": 0.001953125,
+  "age_gain_pct": 1.187928326583664,
+  "age_placebo_gain_pct": -0.01299975059061658,
+  "age_signflip": 0.001953125,
+  "depth_confirmation": {
+    "mean_gain_pct": 1.8105524456358904,
+    "passing_days": 6,
+    "days": 10,
+    "passed": false
+  },
+  "depth_signflip": 0.115234375,
+  "breakout_confirmation": {
+    "mean_gain_pct": -0.15555523875345267,
+    "passing_days": 4,
+    "days": 10,
+    "passed": false
+  },
+  "breakout_signflip": 0.734375,
+  "abs10_observations": 478,
+  "relative_wall_observations": 7530,
+  "relative_wall_contacts": 6498
+}
