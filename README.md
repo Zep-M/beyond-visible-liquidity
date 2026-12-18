@@ -8,7 +8,7 @@
 
 **Zep Marinc** — BSc student, Econometrics & Data Science, Vrije Universiteit Amsterdam. Independent personal research project, not an official university publication.
 
-Independent quantitative research on CME E-mini Nasdaq-100 futures. The project examines how order composition, queue position and age contribute to predictions of individual resting-order outcomes, future liquidity, and price reactions. It also examines execution constraints and negative results. Developed with substantial AI assistance; see [AI collaboration](AI_COLLABORATION.md).
+Independent quantitative research on CME E-mini Nasdaq-100 futures. The project examines how order composition, queue position and age contribute to predictions of individual resting-order outcomes, future liquidity, and price reactions. It also examines execution constraints and negative results. Developed with AI assistance; see [AI collaboration](AI_COLLABORATION.md).
 
 > **Independent working paper, not peer reviewed.** The empirical supplement contains aggregate research statistics only. Underlying data remain subject to applicable Databento/CME terms. No raw market data is included.
 
